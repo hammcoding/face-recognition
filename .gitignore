@@ -1,0 +1,15 @@
+# Python / ai-engine
+ai-engine/venv/
+ai-engine/.env
+ai-engine/__pycache__/
+ai-engine/**/*.pyc
+ai-engine/**/*.pyo
+ai-engine/**/*.pyd
+ai-engine/.pytest_cache/
+ai-engine/.ipynb_checkpoints/
+
+# IDE and system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
